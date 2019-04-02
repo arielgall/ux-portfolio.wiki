@@ -1,3 +1,5 @@
+![](https://github.com/arielgall/ux-portfolio/blob/eaba526265bc8d13762b6b7cc27f272108c2e63b/me.jpg?raw=true)
+
 # 300 word bio (193/300)
 
 Ariel Gall, an Eastern Washington University student, studies visual communication design and the Japanese language. Her love for design, art, and language lend themselves to her work through a unique culture-mashup driven style. Although pencil and paper are the main medium, she also enjoys practicing and testing out new digital tools to create work. 
