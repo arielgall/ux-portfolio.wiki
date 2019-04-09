@@ -1,0 +1,28 @@
+## Overview (What is this, why does this exist, goals of the portfolio, who are you... essentially the bio)
+
+## Definition
+* Be consistent
+* Be clear
+* Have expectations
+
+## Discovery
+* Site visit
+* Experience map
+* Interviews
+* Testing
+* Research
+
+## Design
+* What is your brand identity?
+* Type, color, etc.
+* Don't design by Google
+
+## Projects
+* dashboards
+* ewu vcd website redesign
+* art mashup (world art)
+* personal commissions?
+* web 1 group project
+* google doodle
+* color projects
+* personal projects
