@@ -1,5 +1,5 @@
 ## Overview
-`Lalala`
+*This wiki page is going over my Discovery Process, Brand Identity, and lists some projects I have and plan on adding to my portfolio.
 
 
 ## Discovery Process
