@@ -18,11 +18,11 @@
 * Don't design by Google
 
 ## Projects
-* dashboards
+### Personalized Dashboard
+### Art Mashup
+### Google Doodle
+### Group Coding
 * ewu vcd website redesign
-* art mashup (world art)
 * personal commissions?
-* web 1 group project
-* google doodle
 * color projects
 * personal projects
